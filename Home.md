@@ -2,7 +2,7 @@
 
 Bienvenido a la guía de usuario de OWASP Zed Attack Proxy (ZAP).
 
-. Esta guía está disponible como ayuda contextual dentro de ZAP y en línea a través del siguiente enlace: https://github.com/zaproxy/zap-core-help/wiki/HelpIntro
+. Esta guía está disponible como ayuda contextual dentro de ZAP y en línea a través del siguiente enlace: https://github.com/zaproxy/zap-core-help-es_ES/wiki/HelpIntro
 
 ZAP es una herramienta integrada para pruebas de penetración, permite encontrar vulnerabilidades en aplicaciones web.
 
